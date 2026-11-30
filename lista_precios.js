@@ -225,7 +225,7 @@
   {"Codigo": "ele2", "Producto": "ELECTROVALVULA 2 VIAS 90º", "Precio_Cliente": 16500.00, "Precio_Tecnico": 13500.00, "Cantidad_Stock": 3},
   {"Codigo": "ele4", "Producto": "ELECTROVALVULA CONCEPT 2 VIAS 180°", "Precio_Cliente": 27400.00, "Precio_Tecnico": 22400.00, "Cantidad_Stock": 3},
   {"Codigo": "ele9", "Producto": "ELECTROVALVULA DREAN CONCEPT", "Precio_Cliente": 24700.00, "Precio_Tecnico": 22500.00, "Cantidad_Stock": 4},
-  {"Codigo": "ele010", "Producto": "ELECTROVALVULA DREAN GOLD", "Precio_Cliente": 25100.00, "Precio_Tecnico": 22800.00, "Cantidad_Stock": 3},
+  {"Codigo": "L010", "Producto": "ELECTROVALVULA DREAN GOLD", "Precio_Cliente": 25100.00, "Precio_Tecnico": 22800.00, "Cantidad_Stock": 3},
   {"Codigo": "eli020", "Producto": "ELICE 100MM (FORZADOR GAFA)", "Precio_Cliente": 7425.00, "Precio_Tecnico": 4950.00, "Cantidad_Stock": 1},
   {"Codigo": "em5", "Producto": "EMBRAGUE DREAN CONCEPT COMPLETO", "Precio_Cliente": 7500.00, "Precio_Tecnico": 6900.00, "Cantidad_Stock": 5},
   {"Codigo": "tor014", "Producto": "EMBRAGUE GAFA 6-7 KG", "Precio_Cliente": 18900.00, "Precio_Tecnico": 16400.00, "Cantidad_Stock": 1},
