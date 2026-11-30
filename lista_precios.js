@@ -65,6 +65,7 @@
   {"Codigo": "blo007", "Producto": "BLOCAPUERTA SAMSUN GWF45A6400AC", "Precio_Cliente": 38000.00, "Precio_Tecnico": 31200.00, "Cantidad_Stock": 2},
   {"Codigo": "blo001", "Producto": "BLOCAPUERTA SAMSUNG 1702/1904/8650", "Precio_Cliente": 19700.00, "Precio_Tecnico": 16800.00, "Cantidad_Stock": 4},
   {"Codigo": "blo008", "Producto": "BLOCAPUERTA TIPO ELECTROLUX", "Precio_Cliente": 19900.00, "Precio_Tecnico": 16700.00, "Cantidad_Stock": 2},
+  {"Codigo": "b122", "Producto": "BLOCAPUERTA WIRLPOOL", "Precio_Cliente": 33600.00, "Precio_Tecnico": 26800.00, "Cantidad_Stock": 2},
   {"Codigo": "bom01", "Producto": "BOMBA ASKOLL", "Precio_Cliente": 14500.00, "Precio_Tecnico": 11500.00, "Cantidad_Stock": 35},
   {"Codigo": "bom2", "Producto": "BOMBA DESAGOTE 1/2 GIRO", "Precio_Cliente": 22100.00, "Precio_Tecnico": 18200.00, "Cantidad_Stock": 3},
   {"Codigo": "bom3", "Producto": "BOMBA DESAGOTE 3 TRABAS", "Precio_Cliente": 21800.00, "Precio_Tecnico": 18600.00, "Cantidad_Stock": 2},
