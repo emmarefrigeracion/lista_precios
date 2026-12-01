@@ -6,7 +6,7 @@
   {"Codigo": "ac134", "Producto": "ACEITE REFRIOIL R134-404 X 1 L", "Precio_Cliente": 25000.00, "Precio_Tecnico": 21200.00, "Cantidad_Stock": 1},
   {"Codigo": "ac2", "Producto": "ACOPLE AUTOMOTOR ALTA C/LLAVE", "Precio_Cliente": 21800.00, "Precio_Tecnico": 20100.00, "Cantidad_Stock": 3},
   {"Codigo": "ac3", "Producto": "ACOPLE AUTOMOTOR BAJA C/LLAVE", "Precio_Cliente": 21800.00, "Precio_Tecnico": 20100.00, "Cantidad_Stock": 3},
-  {"Codigo": "ac1", "Producto": "ACOPLES AUTOMOR C/LLAVE  (EL JUEGO)", "Precio_Cliente": 33000.00, "Precio_Tecnico": 35600.00, "Cantidad_Stock": 2},
+  {"Codigo": "ac1", "Producto": "ACOPLES AUTOMOR C/LLAVE  (EL JUEGO)", "Precio_Cliente": 37600.00, "Precio_Tecnico": 35600.00, "Cantidad_Stock": 2},
   {"Codigo": "ter03", "Producto": "ACTUADOR ESLABON DE LUJO", "Precio_Cliente": 24000.00, "Precio_Tecnico": 21000.00, "Cantidad_Stock": 2},
   {"Codigo": "ter04", "Producto": "ACTUADOR GAFA", "Precio_Cliente": 23800.00, "Precio_Tecnico": 19700.00, "Cantidad_Stock": 1},
   {"Codigo": "ter02", "Producto": "ACTUADOR LG  TORQUE", "Precio_Cliente": 33700.00, "Precio_Tecnico": 29400.00, "Cantidad_Stock": 4},
