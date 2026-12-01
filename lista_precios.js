@@ -117,7 +117,7 @@
   {"Codigo": "4-3-4558", "Producto": "CAÑO COBRE  1/2  POR METRO", "Precio_Cliente": 15900.00, "Precio_Tecnico": 14900.00, "Cantidad_Stock": 509},
   {"Codigo": "4-3-4514", "Producto": "CAÑO COBRE  1/4 POR METRO", "Precio_Cliente": 8400.00, "Precio_Tecnico": 7200.00, "Cantidad_Stock": 119},
   {"Codigo": "c34", "Producto": "CAÑO COBRE 3/4", "Precio_Cliente": 21800.00, "Precio_Tecnico": 20300.00, "Cantidad_Stock": 2},
-  {"Codigo": "4-3-4538", "Producto": "CAÑO COBRE 3/8 POR METRO", "Precio_Cliente": 10500.00, "Precio_Tecnico": 9900.00, "Cantidad_Stock": 108},
+  {"Codigo": "4-3-4538", "Producto": "CAÑO COBRE 3/8 POR METRO", "Precio_Cliente": 10500.00, "Precio_Tecnico": 11300.00, "Cantidad_Stock": 108},
   {"Codigo": "4-3-ROLLO5/8", "Producto": "CAÑO COBRE 5/8  POR METRO", "Precio_Cliente": 16500.00, "Precio_Tecnico": 15500.00, "Cantidad_Stock": 1012},
   {"Codigo": "c78", "Producto": "CAÑO COBRE 7/8 X 5 MRS RECTO", "Precio_Cliente": 192000.00, "Precio_Tecnico": 187000.00, "Cantidad_Stock": 1},
   {"Codigo": "capa16", "Producto": "CAPACITOR  16MF", "Precio_Cliente": 5900.00, "Precio_Tecnico": 4500.00, "Cantidad_Stock": 5},
