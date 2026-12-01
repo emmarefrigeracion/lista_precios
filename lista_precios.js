@@ -4,6 +4,7 @@
   {"Codigo": "ac600", "Producto": "ACEITE REFRIOIL PARA R600 A LITRO", "Precio_Cliente": 21000.00, "Precio_Tecnico": 19500.00, "Cantidad_Stock": 2},
   {"Codigo": "ac5", "Producto": "ACEITE REFRIOIL PE-180 1L", "Precio_Cliente": 15500.00, "Precio_Tecnico": 11300.00, "Cantidad_Stock": 1},
   {"Codigo": "ac134", "Producto": "ACEITE REFRIOIL R134-404 X 1 L", "Precio_Cliente": 25000.00, "Precio_Tecnico": 21200.00, "Cantidad_Stock": 1},
+  {"Codigo": "ac2", "Producto": "ACOPLE AUTOMOTOR ALTA C/LLAVE", "Precio_Cliente": 21800.00, "Precio_Tecnico": 20100.00, "Cantidad_Stock": 3},
   {"Codigo": "ac1", "Producto": "ACOPLES RAPIDO CON REGULADOR (JUEGO)", "Precio_Cliente": 33000.00, "Precio_Tecnico": 31500.00, "Cantidad_Stock": 2},
   {"Codigo": "ter03", "Producto": "ACTUADOR ESLABON DE LUJO", "Precio_Cliente": 24000.00, "Precio_Tecnico": 21000.00, "Cantidad_Stock": 2},
   {"Codigo": "ter04", "Producto": "ACTUADOR GAFA", "Precio_Cliente": 23800.00, "Precio_Tecnico": 19700.00, "Cantidad_Stock": 1},
