@@ -274,6 +274,7 @@
   {"Codigo": "gr22", "Producto": "GARRAFA AN22 PLUS (REMPLAZO) 2.7 KG", "Precio_Cliente": 132000.00, "Precio_Tecnico": 125000.00, "Cantidad_Stock": 2},
   {"Codigo": "gar410", "Producto": "GARRAFA GAS 410 2.80 KG", "Precio_Cliente": 153900.00, "Precio_Tecnico": 147744.00, "Cantidad_Stock": 1},
   {"Codigo": "g22", "Producto": "GARRAFA R22 3.400 FRIGOCLEAN", "Precio_Cliente": 146200.00, "Precio_Tecnico": 137800.00, "Cantidad_Stock": 1},
+  {"Codigo": "gas9", "Producto": "GAS 404 FREON 425GR.", "Precio_Cliente": 31000.00, "Precio_Tecnico": 27000.00, "Cantidad_Stock": 5},
   {"Codigo": "GAS001", "Producto": "GAS AN22 780GR. REMPLAZO 22", "Precio_Cliente": 38253.60, "Precio_Tecnico": 34808.40, "Cantidad_Stock": 3},
   {"Codigo": "GAS002", "Producto": "GAS MAPP X 400GR", "Precio_Cliente": 16394.40, "Precio_Tecnico": 14850.00, "Cantidad_Stock": 7},
   {"Codigo": "GAS003", "Producto": "GAS MO49 PLUS X 750GR.", "Precio_Cliente": 55080.00, "Precio_Tecnico": 50220.00, "Cantidad_Stock": 2},
