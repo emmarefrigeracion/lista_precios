@@ -309,7 +309,7 @@
   {"Codigo": "jab2", "Producto": "JABONERA DREAN GOLD BLUE", "Precio_Cliente": 23000.00, "Precio_Tecnico": 18000.00, "Cantidad_Stock": 1},
   {"Codigo": "jab002", "Producto": "JABONERA MOVIL DREAN BLUE", "Precio_Cliente": 13000.00, "Precio_Tecnico": 10000.00, "Cantidad_Stock": 1},
   {"Codigo": "mang011", "Producto": "JGO. ,AMGUERA X 3 R-410", "Precio_Cliente": 39600.00, "Precio_Tecnico": 34254.00, "Cantidad_Stock": 0},
-  {"Codigo": "mang010", "Producto": "JGO. DE MANGUERA X3 R-22", "Precio_Cliente": 19800.00, "Precio_Tecnico": 16000.00, "Cantidad_Stock": 3},
+  {"Codigo": "mang010", "Producto": "JGO. DE MANGUERA X3 R-22", "Precio_Cliente": 21000.00, "Precio_Tecnico": 18900.00, "Cantidad_Stock": 3},
   {"Codigo": "MAN410", "Producto": "JUEDO DE MANGUERA X3 PARA 410 X150M", "Precio_Cliente": 51000.00, "Precio_Tecnico": 49700.00, "Cantidad_Stock": 1},
   {"Codigo": "car3", "Producto": "JUEGO CARBONES IMPORTADOS 12.5 / 13.5", "Precio_Cliente": 12000.00, "Precio_Tecnico": 8400.00, "Cantidad_Stock": 4},
   {"Codigo": "man5", "Producto": "JUEGO DE MANGUERA X3 R410", "Precio_Cliente": 38700.00, "Precio_Tecnico": 35000.00, "Cantidad_Stock": 2},
