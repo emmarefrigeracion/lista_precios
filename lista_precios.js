@@ -555,7 +555,7 @@
   {"Codigo": "concept", "Producto": "SOPORTE CONCEPT 5.05", "Precio_Cliente": 45000.00, "Precio_Tecnico": 38700.00, "Cantidad_Stock": 1},
   {"Codigo": "eje025", "Producto": "SOPORTE DREAN 6-7 KG ORIGINAL", "Precio_Cliente": 29800.00, "Precio_Tecnico": 24700.00, "Cantidad_Stock": 95},
   {"Codigo": "EJE10", "Producto": "SOPORTE DREAN 8/10 KG CARA PLANA", "Precio_Cliente": 37800.00, "Precio_Tecnico": 34800.00, "Cantidad_Stock": 2},
-  {"Codigo": "eje100", "Producto": "SOPORTE DREAN 8KG ORIGINAL CON POLEA", "Precio_Cliente": 41000.00, "Precio_Tecnico": 36800.00, "Cantidad_Stock": 5},
+  {"Codigo": "eje100", "Producto": "SOPORTE DREAN 8KG ORIGINAL CON POLEA", "Precio_Cliente": 39500.00, "Precio_Tecnico": 34500.00, "Cantidad_Stock": 5},
   {"Codigo": "EJE026", "Producto": "SOPORTE DREAN 8KG ORIGINAL REDONDITO", "Precio_Cliente": 34500.00, "Precio_Tecnico": 27800.00, "Cantidad_Stock": 3},
   {"Codigo": "sop011", "Producto": "SOPORTE DREAN CORONITA 6 Y 7KG", "Precio_Cliente": 32000.00, "Precio_Tecnico": 29000.00, "Cantidad_Stock": 3},
   {"Codigo": "lg001", "Producto": "SOPORTE LG  8.5KG  (6305/06)", "Precio_Cliente": 74000.00, "Precio_Tecnico": 74000.00, "Cantidad_Stock": 0},
