@@ -542,7 +542,7 @@
   {"Codigo": "ser001", "Producto": "SERIGRAFIA CONCEPT 5.05 C/S VISOR", "Precio_Cliente": 16800.00, "Precio_Tecnico": 13200.00, "Cantidad_Stock": 4},
   {"Codigo": "service", "Producto": "SERVICIO TECNICO", "Precio_Cliente": 90000.00, "Precio_Tecnico": 90000.00, "Cantidad_Stock": 99},
   {"Codigo": "12-1-22568", "Producto": "SILICONA ACETICA 280ML", "Precio_Cliente": 5800.41, "Precio_Tecnico": 4787.64, "Cantidad_Stock": 4},
-  {"Codigo": "sil002", "Producto": "SILICONA NEUTRA TRANSPARENTE", "Precio_Cliente": 5200.00, "Precio_Tecnico": 5000.00, "Cantidad_Stock": 4},
+  {"Codigo": "sil002", "Producto": "SILICONA NEUTRA TRANSPARENTE", "Precio_Cliente": 7200.00, "Precio_Tecnico": 6500.00, "Cantidad_Stock": 4},
   {"Codigo": "sog001", "Producto": "SOGA 20 METROS 4MM", "Precio_Cliente": 7425.00, "Precio_Tecnico": 6435.00, "Cantidad_Stock": 0},
   {"Codigo": "sop015", "Producto": "SOPORTE  AC&C 8/10KG  (REDONDITO Y CARA PLANA)", "Precio_Cliente": 42500.00, "Precio_Tecnico": 39800.00, "Cantidad_Stock": 4},
   {"Codigo": "eje23", "Producto": "SOPORTE  PATRICK 8KG  CORTO", "Precio_Cliente": 46900.00, "Precio_Tecnico": 41900.00, "Cantidad_Stock": 2},
