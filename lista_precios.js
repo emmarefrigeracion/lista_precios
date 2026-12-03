@@ -548,7 +548,7 @@
   {"Codigo": "eje23", "Producto": "SOPORTE  PATRICK 8KG  CORTO", "Precio_Cliente": 46900.00, "Precio_Tecnico": 41900.00, "Cantidad_Stock": 2},
   {"Codigo": "EJE001", "Producto": "SOPORTE 166  DREAN  CARA PLANA", "Precio_Cliente": 36630.00, "Precio_Tecnico": 30700.00, "Cantidad_Stock": 50},
   {"Codigo": "eje032", "Producto": "SOPORTE 166 ORIGINAL  REDONDITO", "Precio_Cliente": 29502.00, "Precio_Tecnico": 25800.00, "Cantidad_Stock": 0},
-  {"Codigo": "EJE002", "Producto": "SOPORTE AC&C 166 DREAN  CILINDRICO", "Precio_Cliente": 25800.00, "Precio_Tecnico": 22300.00, "Cantidad_Stock": 11},
+  {"Codigo": "EJE002", "Producto": "SOPORTE AC&C 166 DREAN  CILINDRICO", "Precio_Cliente": 25800.00, "Precio_Tecnico": 23300.00, "Cantidad_Stock": 11},
   {"Codigo": "eje011", "Producto": "SOPORTE AC&C BLUE 6-7 KG NACIONAL  (03-04)", "Precio_Cliente": 27600.00, "Precio_Tecnico": 22600.00, "Cantidad_Stock": 19},
   {"Codigo": "EJE003", "Producto": "SOPORTE AURORA 03/03 CONICO", "Precio_Cliente": 28413.00, "Precio_Tecnico": 26235.00, "Cantidad_Stock": 0},
   {"Codigo": "EJE004", "Producto": "SOPORTE BOSH 03/03", "Precio_Cliente": 36000.00, "Precio_Tecnico": 32500.00, "Cantidad_Stock": 0},
