@@ -271,6 +271,7 @@
   {"Codigo": "fuebosh", "Producto": "FUELLR BOSH  CHICO", "Precio_Cliente": 28116.00, "Precio_Tecnico": 24750.00, "Cantidad_Stock": 0},
   {"Codigo": "fun1", "Producto": "FUNDENTE REFRIOIL", "Precio_Cliente": 12000.00, "Precio_Tecnico": 10900.00, "Cantidad_Stock": 2},
   {"Codigo": "fu001", "Producto": "FUSIBLE TERMICO", "Precio_Cliente": 8200.00, "Precio_Tecnico": 6200.00, "Cantidad_Stock": 1},
+  {"Codigo": "fu1", "Producto": "FUSIBLE TERMICO WHIRPOOL", "Precio_Cliente": 15000.00, "Precio_Tecnico": 11500.00, "Cantidad_Stock": 0},
   {"Codigo": "gr22", "Producto": "GARRAFA AN22 PLUS (REMPLAZO) 2.7 KG", "Precio_Cliente": 132000.00, "Precio_Tecnico": 125000.00, "Cantidad_Stock": 2},
   {"Codigo": "gar410", "Producto": "GARRAFA GAS 410 2.80 KG", "Precio_Cliente": 153900.00, "Precio_Tecnico": 147744.00, "Cantidad_Stock": 1},
   {"Codigo": "g22", "Producto": "GARRAFA R22 3.400 FRIGOCLEAN", "Precio_Cliente": 146200.00, "Precio_Tecnico": 137800.00, "Cantidad_Stock": 1},
