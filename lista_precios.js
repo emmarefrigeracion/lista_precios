@@ -313,7 +313,7 @@
   {"Codigo": "MAN410", "Producto": "JUEDO DE MANGUERA X3 PARA 410 X150M", "Precio_Cliente": 51000.00, "Precio_Tecnico": 49700.00, "Cantidad_Stock": 1},
   {"Codigo": "car3", "Producto": "JUEGO CARBONES IMPORTADOS 12.5 / 13.5", "Precio_Cliente": 12000.00, "Precio_Tecnico": 8400.00, "Cantidad_Stock": 4},
   {"Codigo": "man5", "Producto": "JUEGO DE MANGUERA X3 R410", "Precio_Cliente": 38700.00, "Precio_Tecnico": 35000.00, "Cantidad_Stock": 2},
-  {"Codigo": "MAN22", "Producto": "JUEGO DEMANGUERA X3 PARA R22 X1.5M", "Precio_Cliente": 23000.00, "Precio_Tecnico": 24800.00, "Cantidad_Stock": 2},
+  {"Codigo": "MAN22", "Producto": "JUEGO DEMANGUERA X3 PARA R22 X1.5M", "Precio_Cliente": 27500.00, "Precio_Tecnico": 25500.00, "Cantidad_Stock": 2},
   {"Codigo": "6-13-1127", "Producto": "JUEGO MANG. CON  LLAMA Y SOPLETE AUTOGENA", "Precio_Cliente": 63712.44, "Precio_Tecnico": 53032.32, "Cantidad_Stock": 1},
   {"Codigo": "2435", "Producto": "KIT ACCESORIO PARA DESCARGA DE AIRE ACONDICIONADO", "Precio_Cliente": 3876.00, "Precio_Tecnico": 3600.00, "Cantidad_Stock": 10},
   {"Codigo": "gold2", "Producto": "KIT DREAN GOLD COMPLETO", "Precio_Cliente": 64000.00, "Precio_Tecnico": 59000.00, "Cantidad_Stock": 3},
