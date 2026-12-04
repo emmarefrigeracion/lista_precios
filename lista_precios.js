@@ -552,7 +552,7 @@
   {"Codigo": "eje011", "Producto": "SOPORTE AC&C BLUE 6-7 KG NACIONAL  (03-04)", "Precio_Cliente": 27600.00, "Precio_Tecnico": 22600.00, "Cantidad_Stock": 19},
   {"Codigo": "EJE003", "Producto": "SOPORTE AURORA 03/03 CONICO", "Precio_Cliente": 28413.00, "Precio_Tecnico": 26235.00, "Cantidad_Stock": 0},
   {"Codigo": "EJE004", "Producto": "SOPORTE BOSH 03/03", "Precio_Cliente": 36000.00, "Precio_Tecnico": 32500.00, "Cantidad_Stock": 0},
-  {"Codigo": "concept", "Producto": "SOPORTE CONCEPT 5.05", "Precio_Cliente": 47000.00, "Precio_Tecnico": 43900.00, "Cantidad_Stock": 1},
+  {"Codigo": "concept", "Producto": "SOPORTE CONCEPT 5.05", "Precio_Cliente": 57000.00, "Precio_Tecnico": 53000.00, "Cantidad_Stock": 1},
   {"Codigo": "eje025", "Producto": "SOPORTE DREAN 6-7 KG ORIGINAL", "Precio_Cliente": 33000.00, "Precio_Tecnico": 29900.00, "Cantidad_Stock": 95},
   {"Codigo": "EJE10", "Producto": "SOPORTE DREAN 8/10 KG CARA PLANA", "Precio_Cliente": 37800.00, "Precio_Tecnico": 34800.00, "Cantidad_Stock": 2},
   {"Codigo": "eje100", "Producto": "SOPORTE DREAN 8KG ORIGINAL CON POLEA", "Precio_Cliente": 39500.00, "Precio_Tecnico": 34500.00, "Cantidad_Stock": 5},
