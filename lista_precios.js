@@ -602,6 +602,7 @@
   {"Codigo": "ten05", "Producto": "TENSORES LAVARROPA DREAN COCEPT 5.05  C/U", "Precio_Cliente": 1500.00, "Precio_Tecnico": 1200.00, "Cantidad_Stock": 15},
   {"Codigo": "ten002", "Producto": "TENSORES PARA LAVARROPA", "Precio_Cliente": 2178.00, "Precio_Tecnico": 1683.00, "Cantidad_Stock": 0},
   {"Codigo": "dis001", "Producto": "TERMICO 85º /89º PARA DISPENSER", "Precio_Cliente": 6435.00, "Precio_Tecnico": 5148.00, "Cantidad_Stock": 2},
+  {"Codigo": "tc", "Producto": "TERMICO CON CABLE (REDONDITO)", "Precio_Cliente": 4500.00, "Precio_Tecnico": 3900.00, "Cantidad_Stock": 3},
   {"Codigo": "t012", "Producto": "TERMICOS 1/4- 1/3", "Precio_Cliente": 4900.00, "Precio_Tecnico": 3500.00, "Cantidad_Stock": 7},
   {"Codigo": "4798", "Producto": "TERMO ACTUADOR CONCEPT", "Precio_Cliente": 19600.00, "Precio_Tecnico": 17500.00, "Cantidad_Stock": 4},
   {"Codigo": "term", "Producto": "TERMOMETRO DIGITAL CON MEMORIA (GRANDE)", "Precio_Cliente": 41500.00, "Precio_Tecnico": 38500.00, "Cantidad_Stock": 4},
