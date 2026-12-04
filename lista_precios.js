@@ -674,7 +674,7 @@
   {"Codigo": "tue020", "Producto": "TUERCA SECARROPA DREAN", "Precio_Cliente": 4950.00, "Precio_Tecnico": 3267.00, "Cantidad_Stock": 3},
   {"Codigo": "tue005", "Producto": "TUERCAS 1/4", "Precio_Cliente": 2970.00, "Precio_Tecnico": 2200.00, "Cantidad_Stock": 16},
   {"Codigo": "tue010", "Producto": "TUERCAS 3/8", "Precio_Cliente": 4158.00, "Precio_Tecnico": 3069.00, "Cantidad_Stock": 5},
-  {"Codigo": "tur021", "Producto": "TURBINA TANGENCIAL 18CM", "Precio_Cliente": 35900.00, "Precio_Tecnico": 31900.00, "Cantidad_Stock": 3},
+  {"Codigo": "tur021", "Producto": "TURBINA TANGENCIAL 18CM", "Precio_Cliente": 34900.00, "Precio_Tecnico": 29500.00, "Cantidad_Stock": 3},
   {"Codigo": "tur020", "Producto": "TURBINA TANGENCIAL PARA EXHIBIDORA  24CM", "Precio_Cliente": 47000.00, "Precio_Tecnico": 39900.00, "Cantidad_Stock": 1},
   {"Codigo": "013", "Producto": "UNION BRONCE 1/2 (NIPLE)", "Precio_Cliente": 6800.00, "Precio_Tecnico": 5500.00, "Cantidad_Stock": 3},
   {"Codigo": "011", "Producto": "UNION BRONCE 1/4 (NIPLE)", "Precio_Cliente": 5600.00, "Precio_Tecnico": 4500.00, "Cantidad_Stock": 0},
