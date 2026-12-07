@@ -524,6 +524,7 @@
   {"Codigo": "ntn6201", "Producto": "RODAMIENTOS NTN 6201 ALTA VEL  (ZZC3)", "Precio_Cliente": 4500.00, "Precio_Tecnico": 3900.00, "Cantidad_Stock": 5},
   {"Codigo": "ru006", "Producto": "RODAMIENTOSS 6006 FAG / ZNL", "Precio_Cliente": 7000.00, "Precio_Tecnico": 6000.00, "Cantidad_Stock": 3},
   {"Codigo": "rod001", "Producto": "RODMAMIENTO NTN 6202", "Precio_Cliente": 3500.00, "Precio_Tecnico": 2900.00, "Cantidad_Stock": 26},
+  {"Codigo": "58", "Producto": "ROLLO 5/8", "Precio_Cliente": 250000.00, "Precio_Tecnico": 244000.00, "Cantidad_Stock": 100},
   {"Codigo": "38", "Producto": "ROLLO DE CAÑO 3/8 (15M)", "Precio_Cliente": 162000.00, "Precio_Tecnico": 152000.00, "Cantidad_Stock": 100},
   {"Codigo": "12", "Producto": "ROLLO DE CAÑO DE 1/2 (15M)", "Precio_Cliente": 206300.00, "Precio_Tecnico": 205000.00, "Cantidad_Stock": 100},
   {"Codigo": "14", "Producto": "ROLLO DE CAÑO DE 1/4 (15M)", "Precio_Cliente": 100000.00, "Precio_Tecnico": 95000.00, "Cantidad_Stock": 101},
