@@ -290,7 +290,7 @@
   {"Codigo": "r290", "Producto": "GAS R290 LATA 420G", "Precio_Cliente": 30888.00, "Precio_Tecnico": 24948.00, "Cantidad_Stock": 2},
   {"Codigo": "gasr32", "Producto": "GAS R32  680G", "Precio_Cliente": 35164.80, "Precio_Tecnico": 31600.80, "Cantidad_Stock": 4},
   {"Codigo": "gas009", "Producto": "GAS R404 ANTON 650GR", "Precio_Cliente": 33000.00, "Precio_Tecnico": 31000.00, "Cantidad_Stock": 1},
-  {"Codigo": "gas011", "Producto": "GAS R410 ANTON X 650GRMS S/PICO", "Precio_Cliente": 33264.00, "Precio_Tecnico": 31104.00, "Cantidad_Stock": 1},
+  {"Codigo": "gas011", "Producto": "GAS R410 ANTON X 650GRMS S/PICO", "Precio_Cliente": 33264.00, "Precio_Tecnico": 31104.00, "Cantidad_Stock": 10},
   {"Codigo": "009", "Producto": "GAS R410 X650GRC/PICO  NECTON", "Precio_Cliente": 38134.80, "Precio_Tecnico": 33620.40, "Cantidad_Stock": 3},
   {"Codigo": "gas021", "Producto": "GAS R600 ANTON 225GRM", "Precio_Cliente": 16500.00, "Precio_Tecnico": 12500.00, "Cantidad_Stock": 5},
   {"Codigo": "gota", "Producto": "GOTITA PEGAMENTO", "Precio_Cliente": 2475.00, "Precio_Tecnico": 2227.50, "Cantidad_Stock": 5},
