@@ -607,7 +607,7 @@
   {"Codigo": "t012", "Producto": "TERMICOS 1/4- 1/3", "Precio_Cliente": 4900.00, "Precio_Tecnico": 3500.00, "Cantidad_Stock": 7},
   {"Codigo": "4798", "Producto": "TERMO ACTUADOR CONCEPT", "Precio_Cliente": 19600.00, "Precio_Tecnico": 17500.00, "Cantidad_Stock": 4},
   {"Codigo": "term", "Producto": "TERMOMETRO DIGITAL CON MEMORIA (GRANDE)", "Precio_Cliente": 41500.00, "Precio_Tecnico": 38500.00, "Cantidad_Stock": 4},
-  {"Codigo": "ter100", "Producto": "TERMOMETRO DIGITAL SIMPLE", "Precio_Cliente": 6700.00, "Precio_Tecnico": 5900.00, "Cantidad_Stock": 1},
+  {"Codigo": "ter100", "Producto": "TERMOMETRO DIGITAL SIMPLE", "Precio_Cliente": 9900.00, "Precio_Tecnico": 8000.00, "Cantidad_Stock": 3},
   {"Codigo": "ter54", "Producto": "TERMOSATO K54 L1119 PARA FREEZER", "Precio_Cliente": 22000.00, "Precio_Tecnico": 18000.00, "Cantidad_Stock": 2},
   {"Codigo": "terf", "Producto": "TERMOSTAO PARA FREEZER AMBIENTE", "Precio_Cliente": 23600.00, "Precio_Tecnico": 20700.00, "Cantidad_Stock": 3},
   {"Codigo": "ter022", "Producto": "TERMOSTATO  DUAL BOTELLERO", "Precio_Cliente": 16335.00, "Precio_Tecnico": 13365.00, "Cantidad_Stock": 0},
