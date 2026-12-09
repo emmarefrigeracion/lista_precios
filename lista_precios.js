@@ -357,7 +357,7 @@
   {"Codigo": "m1", "Producto": "MARCO FUELLE DREAN GOLD", "Precio_Cliente": 6000.00, "Precio_Tecnico": 5000.00, "Cantidad_Stock": 1},
   {"Codigo": "10147", "Producto": "MENSULA REGULSBLE SPLIT INTERNA", "Precio_Cliente": 14500.00, "Precio_Tecnico": 13500.00, "Cantidad_Stock": 5},
   {"Codigo": "men42", "Producto": "MENSULAS  42 CM", "Precio_Cliente": 16500.00, "Precio_Tecnico": 14000.00, "Cantidad_Stock": 10},
-  {"Codigo": "8-10-03000", "Producto": "MENSULAS 52 CM", "Precio_Cliente": 20400.00, "Precio_Tecnico": 18000.00, "Cantidad_Stock": 13},
+  {"Codigo": "8-10-03000", "Producto": "MENSULAS 52 CM", "Precio_Cliente": 17900.00, "Precio_Tecnico": 16000.00, "Cantidad_Stock": 13},
   {"Codigo": "men62", "Producto": "MENSULAS 62CM", "Precio_Cliente": 32000.00, "Precio_Tecnico": 28000.00, "Cantidad_Stock": 6},
   {"Codigo": "men82", "Producto": "MENSULAS 82CM", "Precio_Cliente": 48700.00, "Precio_Tecnico": 46800.00, "Cantidad_Stock": 3},
   {"Codigo": "mica01", "Producto": "MICA CHICA", "Precio_Cliente": 6000.00, "Precio_Tecnico": 3800.00, "Cantidad_Stock": 7},
