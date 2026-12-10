@@ -216,7 +216,7 @@
   {"Codigo": "dep1", "Producto": "DEPRESOR P MANGUERA DE CARGA", "Precio_Cliente": 1000.00, "Precio_Tecnico": 1000.00, "Cantidad_Stock": 4},
   {"Codigo": "des1", "Producto": "DESHIDRATANTE 250ML", "Precio_Cliente": 4000.00, "Precio_Tecnico": 3500.00, "Cantidad_Stock": 6},
   {"Codigo": "d5", "Producto": "DISCO DE COTE DE WALT X UNIDAD", "Precio_Cliente": 2200.00, "Precio_Tecnico": 2000.00, "Cantidad_Stock": 25},
-  {"Codigo": "res003", "Producto": "DOBLADOA RESORTE 1/2", "Precio_Cliente": 7000.00, "Precio_Tecnico": 5500.00, "Cantidad_Stock": 2},
+  {"Codigo": "res003", "Producto": "DOBLADOA RESORTE 1/2", "Precio_Cliente": 8900.00, "Precio_Tecnico": 7900.00, "Cantidad_Stock": 2},
   {"Codigo": "do001", "Producto": "DOBLADORA DE CAÑO 3 EN 1", "Precio_Cliente": 22260.00, "Precio_Tecnico": 16960.00, "Cantidad_Stock": 0},
   {"Codigo": "res004", "Producto": "DOBLADORA RESORTE 5/8", "Precio_Cliente": 11500.00, "Precio_Tecnico": 9900.00, "Cantidad_Stock": 1},
   {"Codigo": "d2", "Producto": "DUCTO SALIDA DE AIRE PORTATIL 5\" X 2 METROS", "Precio_Cliente": 23760.00, "Precio_Tecnico": 19305.00, "Cantidad_Stock": 0},
