@@ -63,6 +63,7 @@
   {"Codigo": "LPK", "Producto": "BLOCAPUERTA LPK  (LAVASECA)  08KG", "Precio_Cliente": 33600.00, "Precio_Tecnico": 29800.00, "Cantidad_Stock": 1},
   {"Codigo": "blomabe", "Producto": "BLOCAPUERTA MABE  6 & 7 KG", "Precio_Cliente": 15200.00, "Precio_Tecnico": 11900.00, "Cantidad_Stock": 4},
   {"Codigo": "lpk10", "Producto": "BLOCAPUERTA MABE/PATRICK 6 KG  LPK06E10", "Precio_Cliente": 19300.00, "Precio_Tecnico": 17800.00, "Cantidad_Stock": 2},
+  {"Codigo": "blo5", "Producto": "BLOCAPUERTA ORIGINAL CANDY- LONGVIE", "Precio_Cliente": 65000.00, "Precio_Tecnico": 60000.00, "Cantidad_Stock": 1},
   {"Codigo": "blo6", "Producto": "BLOCAPUERTA PATRICK LPK 8/10KG", "Precio_Cliente": 22000.00, "Precio_Tecnico": 18000.00, "Cantidad_Stock": 2},
   {"Codigo": "blo007", "Producto": "BLOCAPUERTA SAMSUN GWF45A6400AC", "Precio_Cliente": 38000.00, "Precio_Tecnico": 31200.00, "Cantidad_Stock": 2},
   {"Codigo": "blo001", "Producto": "BLOCAPUERTA SAMSUNG 1702/1904/8650", "Precio_Cliente": 19700.00, "Precio_Tecnico": 16800.00, "Cantidad_Stock": 4},
