@@ -321,7 +321,7 @@
   {"Codigo": "kit002", "Producto": "KIT INSTALACION 1/4-1/2 CON AISLANTE NEGRO Y CINTA TACSA", "Precio_Cliente": 93000.00, "Precio_Tecnico": 89900.00, "Cantidad_Stock": 73},
   {"Codigo": "kit004", "Producto": "KIT INSTALACION 1/4-3/8 CON AISLANTE NEGRO Y CINTA TACSA", "Precio_Cliente": 84000.00, "Precio_Tecnico": 78900.00, "Cantidad_Stock": 84},
   {"Codigo": "kit1", "Producto": "KIT INSTALACION 1/4-5/8", "Precio_Cliente": 100000.00, "Precio_Tecnico": 97500.00, "Cantidad_Stock": 98},
-  {"Codigo": "kit012", "Producto": "KIT INSTALACION 3/8-5/8 CON AISLANTE NEGRO Y CINTA TACSA", "Precio_Cliente": 118000.00, "Precio_Tecnico": 114000.00, "Cantidad_Stock": 12},
+  {"Codigo": "kit012", "Producto": "KIT INSTALACION 3/8-5/8 CON AISLANTE NEGRO Y CINTA TACSA", "Precio_Cliente": 109000.00, "Precio_Tecnico": 105000.00, "Cantidad_Stock": 12},
   {"Codigo": "kit166", "Producto": "KIT TORNILLOS PARA SOPORTE 166 X3", "Precio_Cliente": 9500.00, "Precio_Tecnico": 8200.00, "Cantidad_Stock": 3},
   {"Codigo": "lam01", "Producto": "LAMPARA ALOGENA", "Precio_Cliente": 3500.00, "Precio_Tecnico": 2900.00, "Cantidad_Stock": 0},
   {"Codigo": "lam02", "Producto": "LAMPARA LED", "Precio_Cliente": 4600.00, "Precio_Tecnico": 3900.00, "Cantidad_Stock": 2},
