@@ -582,7 +582,7 @@
   {"Codigo": "fuga002", "Producto": "TAPA FUGA EXTREME 12ML SIN ADAPTADOR", "Precio_Cliente": 23569.92, "Precio_Tecnico": 20255.40, "Cantidad_Stock": 1},
   {"Codigo": "tap002", "Producto": "TAPA FUGA EXTREME 30ML", "Precio_Cliente": 49401.00, "Precio_Tecnico": 43758.00, "Cantidad_Stock": 9},
   {"Codigo": "056", "Producto": "TAPA FUGA F6 8ML", "Precio_Cliente": 28500.00, "Precio_Tecnico": 26000.00, "Cantidad_Stock": 2},
-  {"Codigo": "K11", "Producto": "TAPA FUGA K11® DOSIS ÚNICA 10ML", "Precio_Cliente": 40100.00, "Precio_Tecnico": 33100.00, "Cantidad_Stock": 2},
+  {"Codigo": "K11", "Producto": "TAPA FUGA K11® DOSIS ÚNICA 10ML", "Precio_Cliente": 40100.00, "Precio_Tecnico": 34700.00, "Cantidad_Stock": 2},
   {"Codigo": "t9", "Producto": "TAPA JABONERA BLUE 6.06", "Precio_Cliente": 17000.00, "Precio_Tecnico": 15000.00, "Cantidad_Stock": 1},
   {"Codigo": "tapa8", "Producto": "TAPA PUERTA SUPERIOR DREAN GOLD", "Precio_Cliente": 49000.00, "Precio_Tecnico": 46000.00, "Cantidad_Stock": 1},
   {"Codigo": "tapa001", "Producto": "TAPA PUERTA SUPERIOR DREAN GOLD BLUE", "Precio_Cliente": 75240.00, "Precio_Tecnico": 64350.00, "Cantidad_Stock": 0},
