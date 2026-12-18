@@ -227,7 +227,7 @@
   {"Codigo": "ele005", "Producto": "ELECTROVALVULA  DREAN BLUE ORIGINAL", "Precio_Cliente": 22800.00, "Precio_Tecnico": 18700.00, "Cantidad_Stock": 7},
   {"Codigo": "ele5", "Producto": "ELECTROVALVULA 1 VIA 180º /90º", "Precio_Cliente": 9500.00, "Precio_Tecnico": 8900.00, "Cantidad_Stock": 8},
   {"Codigo": "ele3", "Producto": "ELECTROVALVULA 2 VIAS 180º WHIRPOOL CON ADAPTADOR", "Precio_Cliente": 28000.00, "Precio_Tecnico": 24500.00, "Cantidad_Stock": 0},
-  {"Codigo": "ele2", "Producto": "ELECTROVALVULA 2 VIAS 90º", "Precio_Cliente": 16500.00, "Precio_Tecnico": 13500.00, "Cantidad_Stock": 3},
+  {"Codigo": "ele2", "Producto": "ELECTROVALVULA 2 VIAS 90º", "Precio_Cliente": 16500.00, "Precio_Tecnico": 13500.00, "Cantidad_Stock": 2},
   {"Codigo": "ele4", "Producto": "ELECTROVALVULA CONCEPT 2 VIAS 180°", "Precio_Cliente": 27400.00, "Precio_Tecnico": 22400.00, "Cantidad_Stock": 3},
   {"Codigo": "ele9", "Producto": "ELECTROVALVULA DREAN CONCEPT", "Precio_Cliente": 24700.00, "Precio_Tecnico": 22500.00, "Cantidad_Stock": 4},
   {"Codigo": "L010", "Producto": "ELECTROVALVULA DREAN GOLD", "Precio_Cliente": 25100.00, "Precio_Tecnico": 22800.00, "Cantidad_Stock": 3},
@@ -287,12 +287,12 @@
   {"Codigo": "gas020", "Producto": "GAS R134 TORRINGTON", "Precio_Cliente": 33048.97, "Precio_Tecnico": 30888.00, "Cantidad_Stock": 0},
   {"Codigo": "gas023", "Producto": "GAS R22 1KG FINLEY", "Precio_Cliente": 46332.00, "Precio_Tecnico": 43480.80, "Cantidad_Stock": 0},
   {"Codigo": "GAS007", "Producto": "GAS R22 X 1KG FREON", "Precio_Cliente": 50000.00, "Precio_Tecnico": 48500.00, "Cantidad_Stock": 98},
-  {"Codigo": "gas010", "Producto": "GAS R22 X 1KG NECTON", "Precio_Cliente": 50004.00, "Precio_Tecnico": 47341.80, "Cantidad_Stock": 5},
+  {"Codigo": "gas010", "Producto": "GAS R22 X 1KG NECTON", "Precio_Cliente": 50004.00, "Precio_Tecnico": 48300.00, "Cantidad_Stock": 4},
   {"Codigo": "290", "Producto": "GAS R290 DE 225GRMS- ANTON", "Precio_Cliente": 16038.00, "Precio_Tecnico": 13662.00, "Cantidad_Stock": 4},
   {"Codigo": "r290", "Producto": "GAS R290 LATA 420G", "Precio_Cliente": 30888.00, "Precio_Tecnico": 24948.00, "Cantidad_Stock": 2},
   {"Codigo": "gasr32", "Producto": "GAS R32  680G", "Precio_Cliente": 35164.80, "Precio_Tecnico": 31600.80, "Cantidad_Stock": 4},
   {"Codigo": "gas009", "Producto": "GAS R404 ANTON 650GR", "Precio_Cliente": 33000.00, "Precio_Tecnico": 31000.00, "Cantidad_Stock": 1},
-  {"Codigo": "gas011", "Producto": "GAS R410 ANTON X 650GRMS S/PICO", "Precio_Cliente": 33264.00, "Precio_Tecnico": 31104.00, "Cantidad_Stock": 9},
+  {"Codigo": "gas011", "Producto": "GAS R410 ANTON X 650GRMS S/PICO", "Precio_Cliente": 33264.00, "Precio_Tecnico": 31104.00, "Cantidad_Stock": 8},
   {"Codigo": "009", "Producto": "GAS R410 X650GRC/PICO  NECTON", "Precio_Cliente": 38134.80, "Precio_Tecnico": 33620.40, "Cantidad_Stock": 3},
   {"Codigo": "gas021", "Producto": "GAS R600 ANTON 225GRM", "Precio_Cliente": 16500.00, "Precio_Tecnico": 12500.00, "Cantidad_Stock": 5},
   {"Codigo": "gota", "Producto": "GOTITA PEGAMENTO", "Precio_Cliente": 2475.00, "Precio_Tecnico": 2227.50, "Cantidad_Stock": 5},
@@ -699,5 +699,5 @@
   {"Codigo": "var05", "Producto": "VARILLA SECARROPA DREAN QV 5.5   47CM", "Precio_Cliente": 12100.00, "Precio_Tecnico": 9400.00, "Cantidad_Stock": 3},
   {"Codigo": "mec001", "Producto": "VASTAGO 45MM (PARA  MECHA  DE  COPA)", "Precio_Cliente": 29304.00, "Precio_Tecnico": 24552.00, "Cantidad_Stock": 1},
   {"Codigo": "visor001", "Producto": "VISOR DREAN NEXT 8 KG (DISPLAY)", "Precio_Cliente": 42372.00, "Precio_Tecnico": 35244.00, "Cantidad_Stock": 0},
-  {"Codigo": "yh12", "Producto": "YH12", "Precio_Cliente": 26000.00, "Precio_Tecnico": 23000.00, "Cantidad_Stock": 14}
+  {"Codigo": "yh12", "Producto": "YH12", "Precio_Cliente": 26000.00, "Precio_Tecnico": 23000.00, "Cantidad_Stock": 13}
 ];
