@@ -119,7 +119,7 @@
   {"Codigo": "cal001", "Producto": "CALOVENTOR SERENA (BLANCO)", "Precio_Cliente": 25000.00, "Precio_Tecnico": 20000.00, "Cantidad_Stock": 5},
   {"Codigo": "cal002", "Producto": "CALOVENTOR SERENA (NEGRO)", "Precio_Cliente": 17000.00, "Precio_Tecnico": 0.00, "Cantidad_Stock": 3},
   {"Codigo": "4-3-4558", "Producto": "CAÑO COBRE  1/2  POR METRO", "Precio_Cliente": 17800.00, "Precio_Tecnico": 16800.00, "Cantidad_Stock": 505},
-  {"Codigo": "4-3-4514", "Producto": "CAÑO COBRE  1/4 POR METRO", "Precio_Cliente": 8400.00, "Precio_Tecnico": 7200.00, "Cantidad_Stock": 108},
+  {"Codigo": "4-3-4514", "Producto": "CAÑO COBRE  1/4 POR METRO", "Precio_Cliente": 7900.00, "Precio_Tecnico": 7000.00, "Cantidad_Stock": 108},
   {"Codigo": "c34", "Producto": "CAÑO COBRE 3/4", "Precio_Cliente": 21800.00, "Precio_Tecnico": 20300.00, "Cantidad_Stock": 2},
   {"Codigo": "4-3-4538", "Producto": "CAÑO COBRE 3/8 POR METRO", "Precio_Cliente": 13400.00, "Precio_Tecnico": 12400.00, "Cantidad_Stock": 88},
   {"Codigo": "4-3-ROLLO5/8", "Producto": "CAÑO COBRE 5/8  POR METRO", "Precio_Cliente": 17800.00, "Precio_Tecnico": 16800.00, "Cantidad_Stock": 1002},
