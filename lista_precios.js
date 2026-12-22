@@ -145,7 +145,7 @@
   {"Codigo": "capa9", "Producto": "CAPACITOR DUAL 25+5MF", "Precio_Cliente": 16900.00, "Precio_Tecnico": 15100.00, "Cantidad_Stock": 0},
   {"Codigo": "4-22-1220004", "Producto": "CAPACITOR DUAL 35 + 2", "Precio_Cliente": 17000.00, "Precio_Tecnico": 15200.00, "Cantidad_Stock": 4},
   {"Codigo": "4-22-122005", "Producto": "CAPACITOR DUAL 40 + 5", "Precio_Cliente": 17000.00, "Precio_Tecnico": 15200.00, "Cantidad_Stock": 1},
-  {"Codigo": "4-22-122008", "Producto": "CAPACITOR DUAL 50+6", "Precio_Cliente": 17900.00, "Precio_Tecnico": 14700.00, "Cantidad_Stock": 3},
+  {"Codigo": "4-22-122008", "Producto": "CAPACITOR DUAL 50+6", "Precio_Cliente": 19200.00, "Precio_Tecnico": 17300.00, "Cantidad_Stock": 3},
   {"Codigo": "cap015", "Producto": "CAPILAR 1.2   (3 METRO)", "Precio_Cliente": 10600.00, "Precio_Tecnico": 8200.00, "Cantidad_Stock": 2},
   {"Codigo": "capi08", "Producto": "CAPILAR COBRE 0.8   (3 METROS)", "Precio_Cliente": 7000.00, "Precio_Tecnico": 6400.00, "Cantidad_Stock": 105},
   {"Codigo": "car001", "Producto": "CARBONES 12.5-13.5 EN CAJA ALFA CARBON", "Precio_Cliente": 21000.00, "Precio_Tecnico": 19500.00, "Cantidad_Stock": 17},
