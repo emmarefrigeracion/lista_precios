@@ -142,7 +142,7 @@
   {"Codigo": "capa1.5", "Producto": "CAPACITOR CUADRADO 1.5MF", "Precio_Cliente": 3900.00, "Precio_Tecnico": 3000.00, "Cantidad_Stock": 6},
   {"Codigo": "capa2", "Producto": "CAPACITOR CUADRADO 2MF", "Precio_Cliente": 3300.00, "Precio_Tecnico": 3000.00, "Cantidad_Stock": 4},
   {"Codigo": "107", "Producto": "CAPACITOR DE ARRANQUE 101-107 P HEL", "Precio_Cliente": 13100.00, "Precio_Tecnico": 12200.00, "Cantidad_Stock": 2},
-  {"Codigo": "capa9", "Producto": "CAPACITOR DUAL 25+5MF", "Precio_Cliente": 16200.00, "Precio_Tecnico": 13950.00, "Cantidad_Stock": 0},
+  {"Codigo": "capa9", "Producto": "CAPACITOR DUAL 25+5MF", "Precio_Cliente": 16900.00, "Precio_Tecnico": 15100.00, "Cantidad_Stock": 0},
   {"Codigo": "4-22-1220004", "Producto": "CAPACITOR DUAL 35 + 2", "Precio_Cliente": 17000.00, "Precio_Tecnico": 15200.00, "Cantidad_Stock": 4},
   {"Codigo": "4-22-122005", "Producto": "CAPACITOR DUAL 40 + 5", "Precio_Cliente": 17000.00, "Precio_Tecnico": 15200.00, "Cantidad_Stock": 1},
   {"Codigo": "4-22-122008", "Producto": "CAPACITOR DUAL 50+6", "Precio_Cliente": 17900.00, "Precio_Tecnico": 14700.00, "Cantidad_Stock": 3},
