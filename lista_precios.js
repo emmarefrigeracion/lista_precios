@@ -144,7 +144,7 @@
   {"Codigo": "107", "Producto": "CAPACITOR DE ARRANQUE 101-107 P HEL", "Precio_Cliente": 13100.00, "Precio_Tecnico": 12200.00, "Cantidad_Stock": 2},
   {"Codigo": "capa9", "Producto": "CAPACITOR DUAL 25+5MF", "Precio_Cliente": 16200.00, "Precio_Tecnico": 13950.00, "Cantidad_Stock": 0},
   {"Codigo": "4-22-1220004", "Producto": "CAPACITOR DUAL 35 + 2", "Precio_Cliente": 17000.00, "Precio_Tecnico": 15200.00, "Cantidad_Stock": 4},
-  {"Codigo": "4-22-122005", "Producto": "CAPACITOR DUAL 40 + 5", "Precio_Cliente": 16000.00, "Precio_Tecnico": 12700.00, "Cantidad_Stock": 1},
+  {"Codigo": "4-22-122005", "Producto": "CAPACITOR DUAL 40 + 5", "Precio_Cliente": 17000.00, "Precio_Tecnico": 15200.00, "Cantidad_Stock": 1},
   {"Codigo": "4-22-122008", "Producto": "CAPACITOR DUAL 50+6", "Precio_Cliente": 17900.00, "Precio_Tecnico": 14700.00, "Cantidad_Stock": 3},
   {"Codigo": "cap015", "Producto": "CAPILAR 1.2   (3 METRO)", "Precio_Cliente": 10600.00, "Precio_Tecnico": 8200.00, "Cantidad_Stock": 2},
   {"Codigo": "capi08", "Producto": "CAPILAR COBRE 0.8   (3 METROS)", "Precio_Cliente": 7000.00, "Precio_Tecnico": 6400.00, "Cantidad_Stock": 105},
