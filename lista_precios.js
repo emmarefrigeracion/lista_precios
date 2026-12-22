@@ -346,7 +346,7 @@
   {"Codigo": "man", "Producto": "MANGUERA PRESOSTATO", "Precio_Cliente": 5600.00, "Precio_Tecnico": 4800.00, "Cantidad_Stock": 8},
   {"Codigo": "man003", "Producto": "MANIFOLD BRONCE DUAL  PARA R22 Y 410", "Precio_Cliente": 78500.00, "Precio_Tecnico": 68000.00, "Cantidad_Stock": 1},
   {"Codigo": "man004", "Producto": "MANIFOLD BRONCE R22", "Precio_Cliente": 46530.00, "Precio_Tecnico": 38907.00, "Cantidad_Stock": 1},
-  {"Codigo": "man02", "Producto": "MANIFOLD DOBLE P 410 C MANG 0.90CM", "Precio_Cliente": 48600.00, "Precio_Tecnico": 42300.00, "Cantidad_Stock": 1},
+  {"Codigo": "man02", "Producto": "MANIFOLD DOBLE P 410 C MANG 0.90CM", "Precio_Cliente": 73200.00, "Precio_Tecnico": 69300.00, "Cantidad_Stock": 2},
   {"Codigo": "man001", "Producto": "MANIFOLD SIMPLE  410 WAY VALVE", "Precio_Cliente": 22300.00, "Precio_Tecnico": 20400.00, "Cantidad_Stock": 3},
   {"Codigo": "man002", "Producto": "MANIFOLD SIMPLE R-410 BAJA", "Precio_Cliente": 22700.00, "Precio_Tecnico": 20400.00, "Cantidad_Stock": 3},
   {"Codigo": "m2", "Producto": "MANIJA DE TIRADOR PARA 166", "Precio_Cliente": 2100.00, "Precio_Tecnico": 1700.00, "Cantidad_Stock": 6},
