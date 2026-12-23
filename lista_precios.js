@@ -676,7 +676,7 @@
   {"Codigo": "tue015", "Producto": "TUERCA REDUCCION 1/2 A 3/8", "Precio_Cliente": 5346.00, "Precio_Tecnico": 3465.00, "Cantidad_Stock": 5},
   {"Codigo": "tue014", "Producto": "TUERCA REDUCCION 5/8 A 1/2", "Precio_Cliente": 7200.00, "Precio_Tecnico": 6500.00, "Cantidad_Stock": 8},
   {"Codigo": "tue020", "Producto": "TUERCA SECARROPA DREAN", "Precio_Cliente": 4950.00, "Precio_Tecnico": 3267.00, "Cantidad_Stock": 3},
-  {"Codigo": "tue005", "Producto": "TUERCAS 1/4", "Precio_Cliente": 2970.00, "Precio_Tecnico": 2200.00, "Cantidad_Stock": 16},
+  {"Codigo": "tue005", "Producto": "TUERCAS 1/4", "Precio_Cliente": 2970.00, "Precio_Tecnico": 2500.00, "Cantidad_Stock": 16},
   {"Codigo": "tue010", "Producto": "TUERCAS 3/8", "Precio_Cliente": 4158.00, "Precio_Tecnico": 3069.00, "Cantidad_Stock": 5},
   {"Codigo": "tue02", "Producto": "TUERCAS DE 1/2", "Precio_Cliente": 4000.00, "Precio_Tecnico": 3400.00, "Cantidad_Stock": 7},
   {"Codigo": "tur021", "Producto": "TURBINA TANGENCIAL 18CM", "Precio_Cliente": 34900.00, "Precio_Tecnico": 29500.00, "Cantidad_Stock": 2},
