@@ -273,7 +273,7 @@
   {"Codigo": "fue010", "Producto": "FUELLE ORIGINAL LONGVIE ORIGINAL 8 KG MODL8010", "Precio_Cliente": 35000.00, "Precio_Tecnico": 30000.00, "Cantidad_Stock": 1},
   {"Codigo": "f10", "Producto": "FUELLE SAMSUNG ORIGINAL", "Precio_Cliente": 52000.00, "Precio_Tecnico": 45600.00, "Cantidad_Stock": 4},
   {"Codigo": "fuebosh", "Producto": "FUELLR BOSH  CHICO", "Precio_Cliente": 28116.00, "Precio_Tecnico": 24750.00, "Cantidad_Stock": 0},
-  {"Codigo": "fun1", "Producto": "FUNDENTE REFRIOIL", "Precio_Cliente": 12000.00, "Precio_Tecnico": 10900.00, "Cantidad_Stock": 2},
+  {"Codigo": "fun1", "Producto": "FUNDENTE REFRIOIL", "Precio_Cliente": 13500.00, "Precio_Tecnico": 12800.00, "Cantidad_Stock": 2},
   {"Codigo": "fu001", "Producto": "FUSIBLE TERMICO", "Precio_Cliente": 8200.00, "Precio_Tecnico": 6200.00, "Cantidad_Stock": 1},
   {"Codigo": "fu1", "Producto": "FUSIBLE TERMICO WHIRPOOL", "Precio_Cliente": 15000.00, "Precio_Tecnico": 11500.00, "Cantidad_Stock": 0},
   {"Codigo": "gr22", "Producto": "GARRAFA AN22 PLUS (REMPLAZO) 2.7 KG", "Precio_Cliente": 132000.00, "Precio_Tecnico": 125000.00, "Cantidad_Stock": 2},
