@@ -40,7 +40,7 @@
   {"Codigo": "ARO000", "Producto": "ARO EMBELLECDOR BLANCO P/AIRE ACONDICIONADO", "Precio_Cliente": 3000.00, "Precio_Tecnico": 2500.00, "Cantidad_Stock": 12},
   {"Codigo": "ARO001", "Producto": "ARO EXTERIOR DREAN BLUE", "Precio_Cliente": 17500.00, "Precio_Tecnico": 13300.00, "Cantidad_Stock": 3},
   {"Codigo": "aro20", "Producto": "ARO EXTERIOR PUERTA NEXT", "Precio_Cliente": 26500.00, "Precio_Tecnico": 24700.00, "Cantidad_Stock": 3},
-  {"Codigo": "b1", "Producto": "BANDEJA PLASTICA BOCHA HELADERA - ATENAX", "Precio_Cliente": 4000.00, "Precio_Tecnico": 2200.00, "Cantidad_Stock": 11},
+  {"Codigo": "b1", "Producto": "BANDEJA PLASTICA BOCHA HELADERA - ATENAX", "Precio_Cliente": 5500.00, "Precio_Tecnico": 4500.00, "Cantidad_Stock": 11},
   {"Codigo": "cuña002", "Producto": "BASE CON CUÑA PARA ESLABON DE LUJO", "Precio_Cliente": 26000.00, "Precio_Tecnico": 22000.00, "Cantidad_Stock": 2},
   {"Codigo": "bas2", "Producto": "BASE SECARROPAS KOHINOOR (PLASTICA)", "Precio_Cliente": 10500.00, "Precio_Tecnico": 9500.00, "Cantidad_Stock": 2},
   {"Codigo": "bi010", "Producto": "BIMETAL  NO FROST CON FUSIBLE", "Precio_Cliente": 10200.00, "Precio_Tecnico": 9500.00, "Cantidad_Stock": 7},
