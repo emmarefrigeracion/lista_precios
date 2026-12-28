@@ -471,6 +471,7 @@
   {"Codigo": "pre004", "Producto": "PRESOSTATOS CONCEPT", "Precio_Cliente": 16900.00, "Precio_Tecnico": 14800.00, "Cantidad_Stock": 3},
   {"Codigo": "t20", "Producto": "PROTECTOR DE TENSION 20A", "Precio_Cliente": 31000.00, "Precio_Tecnico": 27000.00, "Cantidad_Stock": 2},
   {"Codigo": "t10", "Producto": "PROTECTOR DE TENSION GENEVE 10A (HEL/LAV/MICRO)", "Precio_Cliente": 23500.00, "Precio_Tecnico": 19500.00, "Cantidad_Stock": 6},
+  {"Codigo": "R1", "Producto": "RELAY EMBRACO 1/4", "Precio_Cliente": 8500.00, "Precio_Tecnico": 7500.00, "Cantidad_Stock": 5},
   {"Codigo": "rel5", "Producto": "RELAY PROTECTOR EMBRACO FF12BK 1/3 HP", "Precio_Cliente": 25650.00, "Precio_Tecnico": 21330.00, "Cantidad_Stock": 0},
   {"Codigo": "rel6", "Producto": "RELAY PROTECTOR EMBRACO FF8.5BK 1/4HP", "Precio_Cliente": 25650.00, "Precio_Tecnico": 21330.00, "Cantidad_Stock": 2},
   {"Codigo": "rel002", "Producto": "RELE EMBRACO C/ BOBIN ( EN CAJA ) 1/3-1/4", "Precio_Cliente": 26000.00, "Precio_Tecnico": 22000.00, "Cantidad_Stock": 5},
