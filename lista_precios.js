@@ -210,6 +210,7 @@
   {"Codigo": "cue5", "Producto": "CUENTA LITROS LAVAVJILLAS", "Precio_Cliente": 49700.00, "Precio_Tecnico": 44500.00, "Cantidad_Stock": 1},
   {"Codigo": "cuñ002", "Producto": "CUÑA ESLABON DE LUJO", "Precio_Cliente": 6200.00, "Precio_Tecnico": 4700.00, "Cantidad_Stock": 4},
   {"Codigo": "cuñ001", "Producto": "CUÑA FIJACON CONCEPT", "Precio_Cliente": 6200.00, "Precio_Tecnico": 4700.00, "Cantidad_Stock": 3},
+  {"Codigo": "CUP1", "Producto": "CUPLA C CHICOTE P SPLIT 1/4", "Precio_Cliente": 3700.00, "Precio_Tecnico": 3500.00, "Cantidad_Stock": 2},
   {"Codigo": "dam01", "Producto": "DAMPER", "Precio_Cliente": 69000.00, "Precio_Tecnico": 63000.00, "Cantidad_Stock": 3},
   {"Codigo": "dec003", "Producto": "DECAPANTE  (DILVER SOLDER) 114 GR.", "Precio_Cliente": 13500.00, "Precio_Tecnico": 11900.00, "Cantidad_Stock": 1},
   {"Codigo": "DEC001", "Producto": "DECAPANTE P/PLATA X 80G", "Precio_Cliente": 10350.00, "Precio_Tecnico": 8370.00, "Cantidad_Stock": 1},
