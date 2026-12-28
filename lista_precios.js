@@ -359,7 +359,7 @@
   {"Codigo": "mano1", "Producto": "MANO DE OBRA INSTALACION DE AA DE 4000 A 6000 FRIGORIAS", "Precio_Cliente": 168300.00, "Precio_Tecnico": 0.00, "Cantidad_Stock": 0},
   {"Codigo": "mano4", "Producto": "MANO DE OBRA MAS INSUMOS (HELADERA)", "Precio_Cliente": 168300.00, "Precio_Tecnico": 0.00, "Cantidad_Stock": 100},
   {"Codigo": "m1", "Producto": "MARCO FUELLE DREAN GOLD", "Precio_Cliente": 6000.00, "Precio_Tecnico": 5000.00, "Cantidad_Stock": 1},
-  {"Codigo": "10147", "Producto": "MENSULA REGULSBLE SPLIT INTERNA", "Precio_Cliente": 14500.00, "Precio_Tecnico": 13500.00, "Cantidad_Stock": 4},
+  {"Codigo": "10147", "Producto": "MENSULA REGULABLE SPLIT INTERNA", "Precio_Cliente": 14500.00, "Precio_Tecnico": 13500.00, "Cantidad_Stock": 4},
   {"Codigo": "men42", "Producto": "MENSULAS  42 CM", "Precio_Cliente": 16500.00, "Precio_Tecnico": 14000.00, "Cantidad_Stock": 3},
   {"Codigo": "8-10-03000", "Producto": "MENSULAS 52 CM", "Precio_Cliente": 17900.00, "Precio_Tecnico": 16000.00, "Cantidad_Stock": 7},
   {"Codigo": "men62", "Producto": "MENSULAS 62CM", "Precio_Cliente": 32000.00, "Precio_Tecnico": 28000.00, "Cantidad_Stock": 6},
