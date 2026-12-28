@@ -37,7 +37,7 @@
   {"Codigo": "aran2", "Producto": "ARANDELAS  GRANDES", "Precio_Cliente": 30.00, "Precio_Tecnico": 27.00, "Cantidad_Stock": 100},
   {"Codigo": "3694", "Producto": "ARANDELAS POLEA DREAN CONCEP", "Precio_Cliente": 1900.00, "Precio_Tecnico": 1500.00, "Cantidad_Stock": 3},
   {"Codigo": "fle5", "Producto": "ARCO FLEJE DE FRENO PARA SECARROPA KOHINOOR", "Precio_Cliente": 6900.00, "Precio_Tecnico": 5800.00, "Cantidad_Stock": 3},
-  {"Codigo": "ARO000", "Producto": "ARO EMBELLECDOR BLANCO P/AIRE ACONDICIONADO", "Precio_Cliente": 2500.00, "Precio_Tecnico": 2100.00, "Cantidad_Stock": 12},
+  {"Codigo": "ARO000", "Producto": "ARO EMBELLECDOR BLANCO P/AIRE ACONDICIONADO", "Precio_Cliente": 3000.00, "Precio_Tecnico": 2500.00, "Cantidad_Stock": 12},
   {"Codigo": "ARO001", "Producto": "ARO EXTERIOR DREAN BLUE", "Precio_Cliente": 17500.00, "Precio_Tecnico": 13300.00, "Cantidad_Stock": 3},
   {"Codigo": "aro20", "Producto": "ARO EXTERIOR PUERTA NEXT", "Precio_Cliente": 26500.00, "Precio_Tecnico": 24700.00, "Cantidad_Stock": 3},
   {"Codigo": "b1", "Producto": "BANDEJA PLASTICA BOCHA HELADERA - ATENAX", "Precio_Cliente": 4000.00, "Precio_Tecnico": 2200.00, "Cantidad_Stock": 11},
