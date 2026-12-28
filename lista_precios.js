@@ -530,7 +530,7 @@
   {"Codigo": "58", "Producto": "ROLLO 5/8", "Precio_Cliente": 250000.00, "Precio_Tecnico": 244000.00, "Cantidad_Stock": 99},
   {"Codigo": "38", "Producto": "ROLLO DE CAÑO 3/8 (15M)", "Precio_Cliente": 162000.00, "Precio_Tecnico": 152000.00, "Cantidad_Stock": 99},
   {"Codigo": "12", "Producto": "ROLLO DE CAÑO DE 1/2 (15M)", "Precio_Cliente": 218700.00, "Precio_Tecnico": 215000.00, "Cantidad_Stock": 99},
-  {"Codigo": "14", "Producto": "ROLLO DE CAÑO DE 1/4 (15M)", "Precio_Cliente": 100000.00, "Precio_Tecnico": 95000.00, "Cantidad_Stock": 100},
+  {"Codigo": "14", "Producto": "ROLLO DE CAÑO DE 1/4 (15M)", "Precio_Cliente": 100000.00, "Precio_Tecnico": 98600.00, "Cantidad_Stock": 100},
   {"Codigo": "r6", "Producto": "ROLLO MANGUERA CRISTAL POR 25M", "Precio_Cliente": 0.00, "Precio_Tecnico": 37500.00, "Cantidad_Stock": 1000},
   {"Codigo": "r2", "Producto": "RUEDAS CHICAS", "Precio_Cliente": 2600.00, "Precio_Tecnico": 2100.00, "Cantidad_Stock": 6},
   {"Codigo": "1-39-6206SKF", "Producto": "RULEMAN  SKF  6206", "Precio_Cliente": 16137.00, "Precio_Tecnico": 12375.00, "Cantidad_Stock": 1},
