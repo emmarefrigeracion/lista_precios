@@ -221,7 +221,7 @@
   {"Codigo": "d5", "Producto": "DISCO DE COTE DE WALT X UNIDAD", "Precio_Cliente": 2200.00, "Precio_Tecnico": 2000.00, "Cantidad_Stock": 25},
   {"Codigo": "res003", "Producto": "DOBLADOA RESORTE 1/2", "Precio_Cliente": 7000.00, "Precio_Tecnico": 6000.00, "Cantidad_Stock": 2},
   {"Codigo": "do001", "Producto": "DOBLADORA DE CAÑO 3 EN 1", "Precio_Cliente": 32000.00, "Precio_Tecnico": 28000.00, "Cantidad_Stock": 5},
-  {"Codigo": "res004", "Producto": "DOBLADORA RESORTE 5/8", "Precio_Cliente": 11500.00, "Precio_Tecnico": 10900.00, "Cantidad_Stock": 0},
+  {"Codigo": "res004", "Producto": "DOBLADORA RESORTE 5/8", "Precio_Cliente": 7800.00, "Precio_Tecnico": 6800.00, "Cantidad_Stock": 0},
   {"Codigo": "d2", "Producto": "DUCTO SALIDA DE AIRE PORTATIL 5\" X 2 METROS", "Precio_Cliente": 23760.00, "Precio_Tecnico": 19305.00, "Cantidad_Stock": 0},
   {"Codigo": "ele15", "Producto": "ELECTROVALVIULA CONSUL", "Precio_Cliente": 22300.00, "Precio_Tecnico": 19700.00, "Cantidad_Stock": 1},
   {"Codigo": "emicol", "Producto": "ELECTROVALVULA  DREAN BLUE DOBLE EMICOL", "Precio_Cliente": 18400.00, "Precio_Tecnico": 16900.00, "Cantidad_Stock": 7},
