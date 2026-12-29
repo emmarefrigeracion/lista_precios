@@ -287,7 +287,7 @@
   {"Codigo": "GAS003", "Producto": "GAS MO49 PLUS X 750GR.", "Precio_Cliente": 55080.00, "Precio_Tecnico": 50220.00, "Cantidad_Stock": 2},
   {"Codigo": "006", "Producto": "GAS NECTON R134 X900GR", "Precio_Cliente": 41580.00, "Precio_Tecnico": 35164.80, "Cantidad_Stock": 1},
   {"Codigo": "gas13", "Producto": "GAS R134 + SELLA FUGA 340G", "Precio_Cliente": 41580.00, "Precio_Tecnico": 40824.00, "Cantidad_Stock": 1},
-  {"Codigo": "GAS006", "Producto": "GAS R134 ANTON / FREON  * 900 GRM.", "Precio_Cliente": 36500.00, "Precio_Tecnico": 34500.00, "Cantidad_Stock": 88},
+  {"Codigo": "GAS006", "Producto": "GAS R134 ANTON / FREON  * 900 GRM.", "Precio_Cliente": 45000.00, "Precio_Tecnico": 43800.00, "Cantidad_Stock": 88},
   {"Codigo": "gas020", "Producto": "GAS R134 TORRINGTON", "Precio_Cliente": 33048.97, "Precio_Tecnico": 30888.00, "Cantidad_Stock": 0},
   {"Codigo": "gas023", "Producto": "GAS R22 1KG FINLEY", "Precio_Cliente": 46332.00, "Precio_Tecnico": 43480.80, "Cantidad_Stock": 0},
   {"Codigo": "GAS007", "Producto": "GAS R22 X 1KG FREON", "Precio_Cliente": 50000.00, "Precio_Tecnico": 48500.00, "Cantidad_Stock": 93},
