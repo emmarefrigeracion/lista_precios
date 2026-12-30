@@ -409,6 +409,7 @@
   {"Codigo": "pal11", "Producto": "PALANCA SECARROPA ELECTROLUX (TIRA PUERTA)", "Precio_Cliente": 9000.00, "Precio_Tecnico": 6000.00, "Cantidad_Stock": 5},
   {"Codigo": "023", "Producto": "PALANCA SECARROPA PRACTICO CORTA", "Precio_Cliente": 6300.00, "Precio_Tecnico": 5400.00, "Cantidad_Stock": 4},
   {"Codigo": "pale002", "Producto": "PALETA FORZADOR 20-25 NARANJA", "Precio_Cliente": 10395.00, "Precio_Tecnico": 8415.00, "Cantidad_Stock": 1},
+  {"Codigo": "pal2", "Producto": "PALETA FORZADOR 23 CM", "Precio_Cliente": 5200.00, "Precio_Tecnico": 4500.00, "Cantidad_Stock": 6},
   {"Codigo": "pale001", "Producto": "PALETAS PARA FORZADOR 20 CM", "Precio_Cliente": 4800.00, "Precio_Tecnico": 4100.00, "Cantidad_Stock": 3},
   {"Codigo": "P8", "Producto": "PALTE LAVARROPA CONCEPT", "Precio_Cliente": 10200.00, "Precio_Tecnico": 9900.00, "Cantidad_Stock": 3},
   {"Codigo": "6-6", "Producto": "PAÑO PARA SOLDAR REFRIOIL AISLANTE", "Precio_Cliente": 16900.00, "Precio_Tecnico": 14500.00, "Cantidad_Stock": 0},
