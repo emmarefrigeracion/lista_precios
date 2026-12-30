@@ -544,7 +544,7 @@
   {"Codigo": "r2", "Producto": "RUEDAS CHICAS", "Precio_Cliente": 2600.00, "Precio_Tecnico": 2100.00, "Cantidad_Stock": 6},
   {"Codigo": "1-39-6206SKF", "Producto": "RULEMAN  SKF  6206", "Precio_Cliente": 16137.00, "Precio_Tecnico": 12375.00, "Cantidad_Stock": 1},
   {"Codigo": "sac1", "Producto": "SACA OVU", "Precio_Cliente": 4800.00, "Precio_Tecnico": 4200.00, "Cantidad_Stock": 2},
-  {"Codigo": "se6", "Producto": "SELLA FUGA ANNTON CHEM JERINGA 6ML", "Precio_Cliente": 31680.00, "Precio_Tecnico": 26532.00, "Cantidad_Stock": 1},
+  {"Codigo": "se6", "Producto": "SELLA FUGA ANNTON CHEM JERINGA 6ML", "Precio_Cliente": 36000.00, "Precio_Tecnico": 33500.00, "Cantidad_Stock": 3},
   {"Codigo": "sen5", "Producto": "SENSOR 2.7 GENERICO", "Precio_Cliente": 11979.00, "Precio_Tecnico": 8712.00, "Cantidad_Stock": 10},
   {"Codigo": "sen4", "Producto": "SENSOR AIRE SPLIT PRECIO POR JUEGO", "Precio_Cliente": 24750.00, "Precio_Tecnico": 21483.00, "Cantidad_Stock": 0},
   {"Codigo": "sen009", "Producto": "SENSOR DE RESISTENCIA GOLD", "Precio_Cliente": 8910.00, "Precio_Tecnico": 6930.00, "Cantidad_Stock": 0},
