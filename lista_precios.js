@@ -323,7 +323,7 @@
   {"Codigo": "6-13-1127", "Producto": "JUEGO MANG. CON  LLAMA Y SOPLETE AUTOGENA", "Precio_Cliente": 63712.44, "Precio_Tecnico": 53032.32, "Cantidad_Stock": 1},
   {"Codigo": "2435", "Producto": "KIT ACCESORIO PARA DESCARGA DE AIRE ACONDICIONADO", "Precio_Cliente": 4069.80, "Precio_Tecnico": 3780.00, "Cantidad_Stock": 9},
   {"Codigo": "gold2", "Producto": "KIT DREAN GOLD COMPLETO", "Precio_Cliente": 67200.00, "Precio_Tecnico": 61950.00, "Cantidad_Stock": 3},
-  {"Codigo": "kit010", "Producto": "KIT FIJACION DEL 8", "Precio_Cliente": 5508.00, "Precio_Tecnico": 5000.00, "Cantidad_Stock": 77},
+  {"Codigo": "kit010", "Producto": "KIT FIJACION DEL 8", "Precio_Cliente": 5783.40, "Precio_Tecnico": 5250.00, "Cantidad_Stock": 77},
   {"Codigo": "kit002", "Producto": "KIT INSTALACION 1/4-1/2 CON AISLANTE NEGRO Y CINTA TACSA", "Precio_Cliente": 93000.00, "Precio_Tecnico": 89900.00, "Cantidad_Stock": 71},
   {"Codigo": "kit004", "Producto": "KIT INSTALACION 1/4-3/8 CON AISLANTE NEGRO Y CINTA TACSA", "Precio_Cliente": 84000.00, "Precio_Tecnico": 78900.00, "Cantidad_Stock": 84},
   {"Codigo": "kit1", "Producto": "KIT INSTALACION 1/4-5/8", "Precio_Cliente": 100000.00, "Precio_Tecnico": 97500.00, "Cantidad_Stock": 98},
