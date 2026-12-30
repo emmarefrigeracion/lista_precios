@@ -364,7 +364,7 @@
   {"Codigo": "10147", "Producto": "MENSULA REGULABLE SPLIT INTERNA", "Precio_Cliente": 14500.00, "Precio_Tecnico": 13500.00, "Cantidad_Stock": 4},
   {"Codigo": "men42", "Producto": "MENSULAS  42 CM", "Precio_Cliente": 16500.00, "Precio_Tecnico": 14000.00, "Cantidad_Stock": 3},
   {"Codigo": "8-10-03000", "Producto": "MENSULAS 52 CM", "Precio_Cliente": 17900.00, "Precio_Tecnico": 16000.00, "Cantidad_Stock": 7},
-  {"Codigo": "men62", "Producto": "MENSULAS 62CM", "Precio_Cliente": 32000.00, "Precio_Tecnico": 28000.00, "Cantidad_Stock": 6},
+  {"Codigo": "men62", "Producto": "MENSULAS 62CM", "Precio_Cliente": 28000.00, "Precio_Tecnico": 24600.00, "Cantidad_Stock": 6},
   {"Codigo": "men82", "Producto": "MENSULAS 82CM", "Precio_Cliente": 48700.00, "Precio_Tecnico": 46800.00, "Cantidad_Stock": 3},
   {"Codigo": "mica01", "Producto": "MICA CHICA", "Precio_Cliente": 6000.00, "Precio_Tecnico": 3800.00, "Cantidad_Stock": 7},
   {"Codigo": "mica02", "Producto": "MICA GRANDE", "Precio_Cliente": 10500.00, "Precio_Tecnico": 9200.00, "Cantidad_Stock": 1},
