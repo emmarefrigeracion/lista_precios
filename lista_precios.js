@@ -559,7 +559,6 @@
   {"Codigo": "sog001", "Producto": "SOGA 20 METROS 4MM", "Precio_Cliente": 7425.00, "Precio_Tecnico": 6435.00, "Cantidad_Stock": 0},
   {"Codigo": "SOP", "Producto": "SOPLETE PARA MAP", "Precio_Cliente": 39400.00, "Precio_Tecnico": 37600.00, "Cantidad_Stock": 2},
   {"Codigo": "sop015", "Producto": "SOPORTE  AC&C 8/10KG  (REDONDITO Y CARA PLANA)", "Precio_Cliente": 42500.00, "Precio_Tecnico": 39800.00, "Cantidad_Stock": 4},
-  {"Codigo": "eje23", "Producto": "SOPORTE  PATRICK 8KG  CORTO", "Precio_Cliente": 46900.00, "Precio_Tecnico": 41900.00, "Cantidad_Stock": 2},
   {"Codigo": "EJE001", "Producto": "SOPORTE 166  DREAN  CARA PLANA", "Precio_Cliente": 36630.00, "Precio_Tecnico": 30700.00, "Cantidad_Stock": 50},
   {"Codigo": "eje032", "Producto": "SOPORTE 166 ORIGINAL  REDONDITO", "Precio_Cliente": 29502.00, "Precio_Tecnico": 25800.00, "Cantidad_Stock": 0},
   {"Codigo": "EJE002", "Producto": "SOPORTE AC&C 166 DREAN  CILINDRICO", "Precio_Cliente": 25800.00, "Precio_Tecnico": 23300.00, "Cantidad_Stock": 11},
