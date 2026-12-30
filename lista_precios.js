@@ -574,7 +574,7 @@
   {"Codigo": "lg001", "Producto": "SOPORTE LG  8.5KG  (6305/06)", "Precio_Cliente": 74000.00, "Precio_Tecnico": 74000.00, "Cantidad_Stock": 0},
   {"Codigo": "eje015", "Producto": "SOPORTE LONGVIE", "Precio_Cliente": 143748.00, "Precio_Tecnico": 136125.00, "Cantidad_Stock": 1},
   {"Codigo": "eje021", "Producto": "SOPORTE PATRICK LPK 6/7 KG RECTO", "Precio_Cliente": 46500.00, "Precio_Tecnico": 43800.00, "Cantidad_Stock": 1},
-  {"Codigo": "eje22", "Producto": "SOPORTE PATRICK LPK 8 KG LARGO Y CORTO", "Precio_Cliente": 63000.00, "Precio_Tecnico": 59000.00, "Cantidad_Stock": 4},
+  {"Codigo": "eje22", "Producto": "SOPORTE PATRICK LPK 8 KG LARGO Y CORTO", "Precio_Cliente": 78000.00, "Precio_Tecnico": 72000.00, "Cantidad_Stock": 4},
   {"Codigo": "eje022", "Producto": "SOPORTE PATRICKLPK 6/7 KG CONICO", "Precio_Cliente": 48700.00, "Precio_Tecnico": 43200.00, "Cantidad_Stock": 3},
   {"Codigo": "sam07", "Producto": "SOPORTE SAMSUNG 1704 ORIGINAL", "Precio_Cliente": 59800.00, "Precio_Tecnico": 56000.00, "Cantidad_Stock": 1},
   {"Codigo": "sam08", "Producto": "SOPORTE SAMSUNG CARA PLANA  ROD 05/06", "Precio_Cliente": 53200.00, "Precio_Tecnico": 47500.00, "Cantidad_Stock": 6},
